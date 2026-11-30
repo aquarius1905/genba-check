@@ -107,7 +107,6 @@ export function Result({ result, onRestart }: Props) {
             応募したい案件が自分の経歴に合うか判定する（job-fit-agent）
           </span>
         </a>
-        <p className="text-center text-xs text-muted">面接・商談で使える質問リストは準備中です</p>
         <button
           type="button"
           onClick={onRestart}
